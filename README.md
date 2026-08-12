@@ -35,15 +35,8 @@ Each model/variant is scored on:
 - Empty output rate — how often generation failed to produce usable text
 - Average latency (seconds/prediction)
 - Peak GPU memory (MB)
-- Results are visualized as latency vs. quality tradeoff plots to identify the best model/variant for deployment constraints.
 
-Tech Stack:
-
-- Python, pandas
-- Hugging Face transformers, datasets, peft (LoRA), bitsandbytes (4-bit quantization)
-- bert-score, rouge-score for evaluation
-- matplotlib, seaborn for visualization
-- Google Colab (L4 GPU)
+Results are visualized as latency vs. quality tradeoff plots to identify the best model/variant for deployment constraints.
 
 Running the Demo:
 
@@ -51,6 +44,6 @@ The notebook includes an interactive demo cell: enter a row index from the train
 
 Future Work:
 
-Expand training data beyond the current sample size for more robust fine-tuning
-Test larger context windows to capture longer alert histories per event
-Explore structured output (e.g. pred
+- Expand training data beyond the current sample size for more robust fine-tuning
+- Test larger context windows to capture longer alert histories per event
+- Explore structured output rather than pure free text generation
